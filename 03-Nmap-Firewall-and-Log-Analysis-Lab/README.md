@@ -381,4 +381,4 @@ Analyzing firewall and SSH authentication logs provided practical experience ide
 
 Mazin Hassan
 
-Cybersecurity Student | University of South Florida![Uploading 01-Kali-Network-Configuration.png…]()
+Cybersecurity Student | University of South Florida
